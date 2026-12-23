@@ -6,8 +6,8 @@ repositories:
   yasmin:
     type: git
     url: https://github.com/uleroboticsgroup/yasmin
-    version: 6.1.2
+    version: 6.1.5
   poirot:
     type: git
     url: https://github.com/mgonzs13/poirot
-    version: 3.1.4
+    version: 3.2.0

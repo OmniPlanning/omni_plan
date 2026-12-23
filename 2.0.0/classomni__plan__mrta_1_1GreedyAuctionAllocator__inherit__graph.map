@@ -1,0 +1,7 @@
+<map id="omni_plan_mrta::GreedyAuctionAllocator" name="omni_plan_mrta::GreedyAuctionAllocator">
+<area shape="rect" id="Node000001" title="Sequential Single&#45;Item Auction (SSI) with BFS&#45;distance bidding." alt="" coords="5,168,210,208"/>
+<area shape="rect" id="Node000002" href="$classomni__plan__mrta_1_1TaskAllocator.html" title="Abstract base class for multi&#45;robot task allocation strategies." alt="" coords="8,94,207,120"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="110,135,110,167,105,167,105,135"/>
+<area shape="rect" id="Node000003" href="$classomni__plan_1_1utils_1_1ParameterLoader.html" title="Base class for loading parameters." alt="" coords="19,5,196,46"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="110,62,110,93,105,93,105,62"/>
+</map>

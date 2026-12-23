@@ -1,0 +1,17 @@
+<map id="omni_plan_tui::TuiNode" name="omni_plan_tui::TuiNode">
+<area shape="rect" id="Node000001" title="ROS 2 node that drives the OmniPlan TUI." alt="" coords="751,93,908,119"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="476,5,569,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="585,23,654,36,728,56,770,72,806,90,803,95,768,77,726,61,653,41,584,29"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="439,55,606,96"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="622,83,751,96,750,101,622,88"/>
+<area shape="rect" id="Node000004" href="$classomni__plan__tui_1_1DataManager.html" title="Thread&#45;safe store for the latest OmniPlan monitoring data." alt="" coords="184,63,368,88"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="384,73,439,73,439,78,384,78"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="5,63,86,88"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="101,73,183,73,183,78,101,78"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="442,120,603,161"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="618,132,727,121,756,117,757,122,728,126,619,137"/>
+<area shape="rect" id="Node000007" href="$classomni__plan__tui_1_1TuiRenderer.html" title="ncurses&#45;based renderer for the OmniPlan TUI." alt="" coords="187,128,364,154"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="380,138,442,138,442,144,380,144"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="458,185,588,211"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="603,188,664,177,726,160,771,139,808,117,810,122,773,144,728,165,665,182,603,193"/>
+</map>

@@ -1,0 +1,9 @@
+<map id="omni_plan::PlanDispatcher" name="omni_plan::PlanDispatcher">
+<area shape="rect" id="Node000001" title="Abstract base class for PDDL plan dispatchers." alt="" coords="230,46,404,72"/>
+<area shape="rect" id="Node000003" href="$classomni__plan__dispatcher_1_1ParallelPlanDispatcher.html" title="Executes plan actions in parallel using a bounded thread pool." alt="" coords="461,5,619,46"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="419,41,460,35,461,40,420,46"/>
+<area shape="rect" id="Node000004" href="$classomni__plan__dispatcher_1_1SequentialPlanDispatcher.html" title="Executes plan actions one at a time in topological order." alt="" coords="452,71,628,111"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="420,71,452,76,451,81,419,76"/>
+<area shape="rect" id="Node000002" href="$classomni__plan_1_1utils_1_1ParameterLoader.html" title="Base class for loading parameters." alt="" coords="5,39,182,79"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="197,56,229,56,229,62,197,62"/>
+</map>

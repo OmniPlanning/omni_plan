@@ -1,0 +1,15 @@
+<map id="omni_plan_mrta::TaskAllocator" name="omni_plan_mrta::TaskAllocator">
+<area shape="rect" id="Node000001" title="Abstract base class for multi&#45;robot task allocation strategies." alt="" coords="230,128,429,154"/>
+<area shape="rect" id="Node000003" href="$classomni__plan__mrta_1_1CbbaAllocator.html" title="Consensus&#45;Based Bundle Algorithm (CBBA) with h_add / h_max bidding." alt="" coords="479,5,679,31"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="357,116,410,78,476,41,510,29,511,34,478,46,413,82,360,120"/>
+<area shape="rect" id="Node000004" href="$classomni__plan__mrta_1_1CoalitionFormationAllocator.html" title="PDDL&#45;aware task allocator that forms robot teams for multi&#45;robot goals and assigns individual goals t..." alt="" coords="494,55,664,96"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="395,121,498,94,499,99,396,126"/>
+<area shape="rect" id="Node000005" href="$classomni__plan__mrta_1_1GreedyAuctionAllocator.html" title="Sequential Single&#45;Item Auction (SSI) with BFS&#45;distance bidding." alt="" coords="477,120,681,161"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="444,138,476,138,476,144,444,144"/>
+<area shape="rect" id="Node000006" href="$classomni__plan__mrta_1_1RoundRobinAllocator.html" title="Assigns goals to robots in a cyclic round&#45;robin order." alt="" coords="484,186,674,226"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="396,155,499,183,498,188,395,161"/>
+<area shape="rect" id="Node000007" href="$classomni__plan__mrta_1_1SsiAffinityAllocator.html" title="Sequential Single&#45;Item Auction (SSI) with 1&#45;hop affinity bidding." alt="" coords="491,251,667,292"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="361,161,414,199,478,236,507,248,505,253,476,241,411,203,358,165"/>
+<area shape="rect" id="Node000002" href="$classomni__plan_1_1utils_1_1ParameterLoader.html" title="Base class for loading parameters." alt="" coords="5,120,182,161"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="198,138,229,138,229,144,198,144"/>
+</map>

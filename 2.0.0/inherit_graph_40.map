@@ -1,0 +1,15 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,112,106,137"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="154,112,275,137"/>
+<area shape="poly" id="edge74_Node000000_Node000001" title=" " alt="" coords="121,122,154,122,154,127,121,127"/>
+<area shape="rect" id="Node000002" href="$classomni__plan__knowledge__base_1_1KnowledgeBaseException.html" title="Base exception class for knowledge base errors." alt="" coords="323,104,535,145"/>
+<area shape="poly" id="edge75_Node000001_Node000002" title=" " alt="" coords="291,122,322,122,322,127,291,127"/>
+<area shape="rect" id="Node000003" href="$classomni__plan__knowledge__base_1_1InvalidPredicateException.html" title="Exception thrown when a ground predicate does not match its predicate definition (arity or argument t..." alt="" coords="593,5,804,46"/>
+<area shape="poly" id="edge76_Node000002_Node000003" title=" " alt="" coords="488,95,582,56,620,44,622,49,584,62,490,100"/>
+<area shape="rect" id="Node000004" href="$classomni__plan__knowledge__base_1_1ObjectNotFoundException.html" title="Exception thrown when a referenced object does not exist." alt="" coords="592,71,805,111"/>
+<area shape="poly" id="edge77_Node000002_Node000004" title=" " alt="" coords="551,107,591,102,592,107,551,112"/>
+<area shape="rect" id="Node000005" href="$classomni__plan__knowledge__base_1_1PredicateNotFoundException.html" title="Exception thrown when a referenced predicate does not exist." alt="" coords="583,136,814,177"/>
+<area shape="poly" id="edge78_Node000002_Node000005" title=" " alt="" coords="551,136,583,140,583,145,551,141"/>
+<area shape="rect" id="Node000006" href="$classomni__plan__knowledge__base_1_1TypeNotFoundException.html" title="Exception thrown when a referenced type does not exist." alt="" coords="597,201,800,242"/>
+<area shape="poly" id="edge79_Node000002_Node000006" title=" " alt="" coords="492,149,584,186,622,198,621,203,582,191,490,154"/>
+</map>

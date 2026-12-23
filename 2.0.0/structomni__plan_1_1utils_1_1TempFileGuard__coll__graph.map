@@ -1,0 +1,7 @@
+<map id="omni_plan::utils::TempFileGuard" name="omni_plan::utils::TempFileGuard">
+<area shape="rect" id="Node000001" title="RAII guard that removes a file on destruction." alt="" coords="5,192,176,233"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="52,95,129,121"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="93,136,93,192,88,192,88,136"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="29,5,152,46"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="93,61,93,95,88,95,88,61"/>
+</map>

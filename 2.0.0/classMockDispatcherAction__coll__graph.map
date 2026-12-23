@@ -1,0 +1,38 @@
+<map id="MockDispatcherAction" name="MockDispatcherAction">
+<area shape="rect" id="Node000001" title="Controllable mock action for dispatcher tests." alt="" coords="1937,252,2090,278"/>
+<area shape="rect" id="Node000002" href="$classomni__plan_1_1pddl_1_1Action.html" title="Represents an action in a PDDL domain." alt="" coords="1664,202,1817,228"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1833,222,1914,235,1968,249,1967,254,1913,241,1832,228"/>
+<area shape="rect" id="Node000003" href="$classomni__plan_1_1utils_1_1ParameterLoader.html" title="Base class for loading parameters." alt="" coords="1058,164,1235,205"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="1250,187,1664,209,1663,214,1250,193"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="178,197,255,223"/>
+<area shape="poly" id="edge9_Node000002_Node000004" title=" " alt="" coords="233,182,253,157,278,132,321,96,357,69,397,52,451,46,1462,46,1507,51,1550,65,1591,85,1628,109,1690,160,1730,200,1726,204,1687,164,1625,113,1588,89,1548,70,1506,56,1462,51,451,51,398,57,360,74,324,100,281,136,257,160,237,186"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="241,185,278,160,320,144,364,137,547,110,622,102,692,99,762,100,836,107,1018,139,1093,161,1091,166,1017,145,836,112,761,105,692,104,622,107,548,115,365,142,321,149,281,164,244,189"/>
+<area shape="rect" id="Node000007" href="$structomni__plan_1_1utils_1_1ParameterLoader_1_1ParameterInfo.html" title="Structure to hold parameter information." alt="" coords="364,151,541,192"/>
+<area shape="poly" id="edge7_Node000007_Node000004" title=" " alt="" coords="270,199,363,183,364,188,271,204"/>
+<area shape="rect" id="Node000010" href="$classomni__plan_1_1pddl_1_1Object.html" title="Represents an object in a PDDL domain." alt="" coords="375,256,530,282"/>
+<area shape="poly" id="edge12_Node000010_Node000004" title=" " alt="" coords="249,229,280,246,327,258,375,264,374,269,326,263,278,250,246,234"/>
+<area shape="rect" id="Node000013" href="$classomni__plan_1_1pddl_1_1Predicate.html" title="Represents a predicate in a PDDL domain." alt="" coords="671,332,842,358"/>
+<area shape="poly" id="edge16_Node000013_Node000004" title=" " alt="" coords="242,232,295,277,329,299,365,314,444,333,526,343,603,347,670,347,670,352,603,353,525,349,443,338,363,320,326,304,292,282,239,236"/>
+<area shape="rect" id="Node000014" title=" " alt="" coords="373,386,532,412"/>
+<area shape="poly" id="edge18_Node000014_Node000004" title=" " alt="" coords="222,238,227,271,237,310,254,347,281,378,301,390,324,398,373,405,372,410,323,404,299,395,278,382,250,350,232,311,222,272,217,239"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="5,190,129,230"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="144,207,178,207,178,213,144,213"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="678,137,835,192"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="851,167,1058,177,1058,183,851,172"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="556,166,677,164,677,169,556,172"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="675,216,838,257"/>
+<area shape="poly" id="edge8_Node000003_Node000008" title=" " alt="" coords="852,224,1017,204,1058,197,1058,203,1018,209,853,229"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="866,270,1017,310"/>
+<area shape="poly" id="edge10_Node000002_Node000009" title=" " alt="" coords="1033,279,1663,220,1664,225,1033,284"/>
+<area shape="poly" id="edge11_Node000009_Node000010" title=" " alt="" coords="545,270,866,284,866,289,545,275"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="1380,288,1542,329"/>
+<area shape="poly" id="edge13_Node000002_Node000011" title=" " alt="" coords="1557,323,1600,319,1620,312,1638,302,1649,288,1650,273,1652,255,1662,238,1678,226,1681,231,1666,241,1657,257,1656,273,1654,290,1642,306,1622,317,1601,324,1558,328"/>
+<area shape="rect" id="Node000012" href="$classomni__plan_1_1pddl_1_1TimingPredicate.html" title="Represents a timing predicate in a PDDL domain." alt="" coords="1041,304,1252,330"/>
+<area shape="poly" id="edge14_Node000011_Node000012" title=" " alt="" coords="1267,311,1379,308,1379,313,1267,316"/>
+<area shape="poly" id="edge15_Node000012_Node000013" title=" " alt="" coords="857,335,1041,322,1041,327,858,340"/>
+<area shape="poly" id="edge17_Node000013_Node000014" title=" " alt="" coords="548,391,646,377,719,356,721,361,647,382,548,396"/>
+<area shape="rect" id="Node000015" title=" " alt="" coords="1680,252,1801,278"/>
+<area shape="poly" id="edge19_Node000001_Node000015" title=" " alt="" coords="1816,262,1937,262,1937,267,1816,267"/>
+<area shape="rect" id="Node000016" title=" " alt="" coords="1676,305,1806,331"/>
+<area shape="poly" id="edge20_Node000001_Node000016" title=" " alt="" coords="1821,306,1913,290,1969,275,1971,281,1914,296,1822,311"/>
+</map>

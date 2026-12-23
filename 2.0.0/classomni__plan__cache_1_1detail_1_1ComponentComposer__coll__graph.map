@@ -1,0 +1,9 @@
+<map id="omni_plan_cache::detail::ComponentComposer" name="omni_plan_cache::detail::ComponentComposer">
+<area shape="rect" id="Node000001" title="Decomposes goals into independent components and stitches sub&#45;plans." alt="" coords="27,324,187,365"/>
+<area shape="rect" id="Node000002" href="$structomni__plan__cache_1_1detail_1_1ComponentComposer_1_1Options.html" title="Tuning knobs for decomposition and solving." alt="" coords="5,212,209,253"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="110,268,110,324,104,324,104,268"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="68,95,146,121"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="110,137,110,212,104,212,104,137"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="45,5,169,46"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="110,61,110,95,104,95,104,61"/>
+</map>

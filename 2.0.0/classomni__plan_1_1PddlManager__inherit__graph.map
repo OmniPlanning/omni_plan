@@ -1,0 +1,16 @@
+<map id="omni_plan::PddlManager" name="omni_plan::PddlManager">
+<area shape="rect" id="Node000001" title="Base class for managing PDDL domain and problem generation." alt="" coords="230,35,392,60"/>
+<area shape="rect" id="Node000003" href="$classMockPddlManager.html" title="Minimal PddlManager implementation for testing. Records how many times effects are applied for assert..." alt="" coords="454,5,584,31"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="407,40,475,29,476,34,408,46"/>
+<area shape="poly" id="edge4_Node000001_Node000003" title=" " alt="" coords="369,29,453,16,454,22,370,34"/>
+<area shape="rect" id="Node000005" href="$classomni__plan__knowledge__base_1_1KbPddlManager.html" title="PDDL manager that uses ROS 2 services to communicate with the knowledge base." alt="" coords="442,55,596,96"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="408,58,442,62,441,68,407,63"/>
+<area shape="rect" id="Node000007" href="$classomni__plan__knowledge__graph_1_1KgPddlManager.html" title="PDDL manager implementation using a knowledge graph for state representation." alt="" coords="440,120,598,161"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="355,65,441,105,469,117,467,122,439,110,353,70"/>
+<area shape="rect" id="Node000002" href="$classomni__plan_1_1utils_1_1ParameterLoader.html" title="Base class for loading parameters." alt="" coords="5,27,182,68"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="197,45,229,45,229,50,197,50"/>
+<area shape="rect" id="Node000004" href="$classThrowingPddlManager.html" title="PddlManager whose apply_effect always throws, used to exercise the dispatcher&#39;s exception handling in..." alt="" coords="653,5,803,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="599,16,652,16,652,21,599,21"/>
+<area shape="rect" id="Node000006" href="$classTestableKbPddlManager.html" title="KbPddlManager exposing the cached goal flag so a test can simulate a missed goal&#45;removal update notif..." alt="" coords="646,63,810,88"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="612,73,646,73,646,78,612,78"/>
+</map>

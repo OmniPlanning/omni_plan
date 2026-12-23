@@ -1,0 +1,7 @@
+<map id="omni_plan_knowledge_graph::KgPddlManager::CallbackState" name="omni_plan_knowledge_graph::KgPddlManager::CallbackState">
+<area shape="rect" id="Node000001" title="State shared with the registered graph callback." alt="" coords="55,102,214,158"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,136,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="87,43,121,100,116,103,83,46"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="160,5,240,31"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="187,46,153,103,148,100,183,43"/>
+</map>

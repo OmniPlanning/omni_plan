@@ -1,0 +1,35 @@
+<map id="TestMrtaPlanner" name="TestMrtaPlanner">
+<area shape="rect" id="Node000001" title=" " alt="" coords="2001,230,2118,255"/>
+<area shape="rect" id="Node000002" href="$classomni__plan__mrta_1_1MrtaPlanner.html" title="Multi&#45;Robot Task Allocation planner that decomposes PDDL problems across robots using a pluggable tas..." alt="" coords="1762,230,1952,255"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1967,240,2001,240,2001,245,1967,245"/>
+<area shape="rect" id="Node000003" href="$classomni__plan_1_1Planner.html" title="Base class for automated planning algorithms." alt="" coords="1190,164,1320,190"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="1322,157,1379,146,1481,131,1562,125,1601,127,1642,134,1739,165,1797,195,1841,227,1838,231,1794,200,1737,170,1641,139,1600,133,1562,130,1481,136,1379,152,1323,163"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="1444,157,1590,197"/>
+<area shape="poly" id="edge15_Node000013_Node000003" title=" " alt="" coords="1336,174,1444,174,1444,180,1336,180"/>
+<area shape="rect" id="Node000004" href="$classomni__plan_1_1utils_1_1ParameterLoader.html" title="Base class for loading parameters." alt="" coords="930,165,1106,205"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="1122,179,1190,177,1190,182,1122,184"/>
+<area shape="rect" id="Node000015" href="$classomni__plan__mrta_1_1TaskAllocator.html" title="Abstract base class for multi&#45;robot task allocation strategies." alt="" coords="1156,222,1355,247"/>
+<area shape="poly" id="edge18_Node000015_Node000004" title=" " alt="" coords="1122,204,1191,218,1190,223,1121,209"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="178,107,255,132"/>
+<area shape="poly" id="edge10_Node000002_Node000005" title=" " alt="" coords="266,99,342,77,386,69,430,66,1519,66,1584,69,1634,80,1682,99,1740,131,1773,154,1804,180,1847,227,1843,231,1800,184,1770,158,1737,135,1680,104,1633,85,1583,75,1518,72,430,72,387,75,343,82,267,104"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="271,118,506,124,812,142,906,154,940,161,938,167,906,160,812,148,506,130,271,123"/>
+<area shape="rect" id="Node000008" href="$structomni__plan_1_1utils_1_1ParameterLoader_1_1ParameterInfo.html" title="Structure to hold parameter information." alt="" coords="343,158,520,199"/>
+<area shape="poly" id="edge8_Node000008_Node000005" title=" " alt="" coords="246,140,280,159,311,168,343,173,342,178,310,173,278,164,244,145"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="5,99,129,140"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="144,117,178,117,178,122,144,122"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="652,157,810,213"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="825,182,930,182,930,188,825,188"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="535,178,652,181,652,186,535,183"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="650,237,812,277"/>
+<area shape="poly" id="edge9_Node000004_Node000009" title=" " alt="" coords="826,231,905,211,934,203,936,209,907,216,828,236"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="1441,287,1593,328"/>
+<area shape="poly" id="edge11_Node000002_Node000010" title=" " alt="" coords="1608,291,1738,268,1803,253,1804,258,1739,273,1609,297"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="1432,352,1602,408"/>
+<area shape="poly" id="edge12_Node000002_Node000011" title=" " alt="" coords="1617,356,1677,338,1737,315,1793,284,1837,254,1840,258,1796,289,1739,320,1679,343,1618,361"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="1432,432,1602,488"/>
+<area shape="poly" id="edge13_Node000002_Node000012" title=" " alt="" coords="1616,435,1678,412,1737,380,1773,350,1804,314,1846,254,1850,257,1808,318,1777,354,1740,385,1680,417,1618,440"/>
+<area shape="poly" id="edge14_Node000002_Node000013" title=" " alt="" coords="1606,188,1739,212,1803,226,1802,232,1738,217,1605,193"/>
+<area shape="rect" id="Node000014" title=" " alt="" coords="1426,222,1608,263"/>
+<area shape="poly" id="edge16_Node000002_Node000014" title=" " alt="" coords="1624,240,1762,240,1762,245,1624,245"/>
+<area shape="poly" id="edge17_Node000014_Node000015" title=" " alt="" coords="1371,235,1426,237,1425,242,1371,241"/>
+</map>

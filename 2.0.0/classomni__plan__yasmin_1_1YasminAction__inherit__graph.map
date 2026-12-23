@@ -1,0 +1,15 @@
+<map id="omni_plan_yasmin::YasminAction" name="omni_plan_yasmin::YasminAction">
+<area shape="rect" id="Node000001" title="YasminAction class that integrates Yasmin state machines with OmniPlan actions. Inherits from both om..." alt="" coords="463,55,641,95"/>
+<area shape="rect" id="Node000006" href="$classMoveYasminAction.html" title=" " alt="" coords="689,37,824,62"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="657,59,689,55,690,61,657,65"/>
+<area shape="rect" id="Node000007" href="$classTestYasminAction.html" title="Concrete implementation of YasminAction for testing." alt="" coords="692,86,821,112"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="657,85,693,89,692,94,657,90"/>
+<area shape="rect" id="Node000002" href="$classomni__plan_1_1pddl_1_1Action.html" title="Represents an action in a PDDL domain." alt="" coords="246,13,399,38"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="401,40,463,53,462,58,400,45"/>
+<area shape="rect" id="Node000003" href="$classomni__plan_1_1utils_1_1ParameterLoader.html" title="Base class for loading parameters." alt="" coords="5,5,182,46"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="198,23,245,23,245,28,198,28"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="248,62,396,88"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="412,72,462,72,462,78,412,78"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="230,112,415,153"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="420,105,467,93,469,99,422,110"/>
+</map>

@@ -1,0 +1,19 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,179,105,204"/>
+<area shape="rect" id="Node000001" href="$classClearGoalsState.html" title=" " alt="" coords="160,5,276,31"/>
+<area shape="poly" id="edge120_Node000000_Node000001" title=" " alt="" coords="65,163,98,102,122,69,151,40,169,29,171,34,154,44,126,72,102,105,70,166"/>
+<area shape="rect" id="Node000002" href="$classDispatchPlanState.html" title=" " alt="" coords="154,55,283,80"/>
+<area shape="poly" id="edge121_Node000000_Node000002" title=" " alt="" coords="73,165,107,126,151,89,172,79,174,83,154,94,111,130,77,168"/>
+<area shape="rect" id="Node000003" href="$classGeneratePddlState.html" title=" " alt="" coords="153,104,284,130"/>
+<area shape="poly" id="edge122_Node000000_Node000003" title=" " alt="" coords="92,168,152,138,178,128,180,133,154,143,94,173"/>
+<area shape="rect" id="Node000004" href="$classIdleState.html" title=" " alt="" coords="182,153,255,179"/>
+<area shape="poly" id="edge123_Node000000_Node000004" title=" " alt="" coords="119,179,181,169,182,174,120,184"/>
+<area shape="rect" id="Node000005" href="$classLoadPluginsState.html" title=" " alt="" coords="156,203,280,228"/>
+<area shape="poly" id="edge124_Node000000_Node000005" title=" " alt="" coords="121,198,156,204,156,209,120,204"/>
+<area shape="rect" id="Node000006" href="$classMoveState.html" title=" " alt="" coords="176,252,260,278"/>
+<area shape="poly" id="edge125_Node000000_Node000006" title=" " alt="" coords="95,210,154,238,180,249,178,254,152,243,93,214"/>
+<area shape="rect" id="Node000007" href="$classPlanState.html" title=" " alt="" coords="179,301,258,327"/>
+<area shape="poly" id="edge126_Node000000_Node000007" title=" " alt="" coords="77,215,111,252,154,288,180,301,177,305,151,292,107,256,73,218"/>
+<area shape="rect" id="Node000008" href="$classValidatePlanState.html" title=" " alt="" coords="156,351,281,376"/>
+<area shape="poly" id="edge127_Node000000_Node000008" title=" " alt="" coords="70,217,102,277,126,310,154,337,171,348,169,352,151,342,122,313,98,280,65,220"/>
+</map>

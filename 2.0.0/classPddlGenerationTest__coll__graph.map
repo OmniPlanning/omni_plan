@@ -1,0 +1,7 @@
+<map id="PddlGenerationTest" name="PddlGenerationTest">
+<area shape="rect" id="Node000001" title="Test fixture for PDDL generation tests." alt="" coords="57,117,193,143"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,13,98,38"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="71,50,118,115,114,118,67,53"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="122,5,274,46"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="177,60,136,118,131,115,173,57"/>
+</map>

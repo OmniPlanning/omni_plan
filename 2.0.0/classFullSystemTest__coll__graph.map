@@ -1,0 +1,15 @@
+<map id="FullSystemTest" name="FullSystemTest">
+<area shape="rect" id="Node000001" title="Test fixture for plugin loading tests." alt="" coords="26,355,138,381"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="14,244,107,269"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="68,284,82,355,77,356,63,285"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="131,229,297,284"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="171,296,98,357,95,353,168,292"/>
+<area shape="rect" id="Node000004" href="$classomni__plan__knowledge__base_1_1KnowledgeBaseClient.html" title="Client interface for interacting with the knowledge base." alt="" coords="119,117,309,158"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="217,173,217,228,211,228,211,173"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="5,13,87,38"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="64,50,82,71,103,91,148,114,145,119,100,95,78,75,60,53"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="111,5,317,46"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="217,61,217,117,211,117,211,61"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="342,13,422,38"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="356,50,291,95,252,119,249,114,289,91,353,45"/>
+</map>

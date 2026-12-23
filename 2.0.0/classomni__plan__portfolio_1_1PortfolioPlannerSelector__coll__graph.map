@@ -1,0 +1,28 @@
+<map id="omni_plan_portfolio::PortfolioPlannerSelector" name="omni_plan_portfolio::PortfolioPlannerSelector">
+<area shape="rect" id="Node000001" title="UCB1 multi&#45;armed bandit for planner selection." alt="" coords="2042,254,2209,295"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="1743,181,1891,237"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1907,225,2042,254,2041,259,1906,231"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="178,135,255,161"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="259,165,337,194,383,205,430,209,1562,209,1742,208,1742,213,1562,214,430,214,382,210,335,199,257,170"/>
+<area shape="rect" id="Node000007" href="$classomni__plan_1_1utils_1_1ParameterLoader.html" title="Base class for loading parameters." alt="" coords="1061,93,1238,133"/>
+<area shape="poly" id="edge7_Node000007_Node000003" title=" " alt="" coords="247,123,278,105,310,94,343,88,510,54,642,32,706,27,775,26,852,30,944,40,988,48,1031,61,1106,90,1104,95,1030,66,987,53,943,45,852,36,774,31,706,32,643,37,511,59,344,93,311,99,280,110,249,128"/>
+<area shape="rect" id="Node000009" href="$structomni__plan_1_1utils_1_1ParameterLoader_1_1ParameterInfo.html" title="Structure to hold parameter information." alt="" coords="343,102,520,143"/>
+<area shape="poly" id="edge10_Node000009_Node000003" title=" " alt="" coords="271,139,343,130,343,136,271,144"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="544,232,757,317"/>
+<area shape="poly" id="edge13_Node000011_Node000003" title=" " alt="" coords="228,174,247,216,262,236,281,251,311,267,343,279,412,292,480,295,543,291,543,297,480,301,411,298,342,284,309,272,278,256,258,239,243,219,223,176"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="5,127,129,168"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="144,145,178,145,178,150,144,150"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="1488,129,1634,169"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="1649,167,1743,189,1742,194,1648,172"/>
+<area shape="rect" id="Node000006" href="$classomni__plan_1_1Planner.html" title="Base class for automated planning algorithms." alt="" coords="1287,126,1417,151"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="1433,140,1488,143,1488,148,1432,145"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="1253,123,1287,128,1287,133,1253,129"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="784,55,941,110"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="957,90,1061,101,1061,106,956,95"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="535,110,783,87,783,92,535,116"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="781,134,943,175"/>
+<area shape="poly" id="edge11_Node000007_Node000010" title=" " alt="" coords="959,138,1037,127,1061,123,1061,129,1038,132,959,143"/>
+<area shape="poly" id="edge12_Node000001_Node000011" title=" " alt="" coords="772,272,1001,272,1818,272,2042,272,2042,277,1818,277,1001,277,772,277"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="1777,312,1857,338"/>
+<area shape="poly" id="edge14_Node000001_Node000012" title=" " alt="" coords="1873,325,1942,323,2017,314,2079,293,2081,298,2019,319,1943,329,1873,330"/>
+</map>

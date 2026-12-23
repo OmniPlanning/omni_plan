@@ -1,0 +1,10 @@
+<map id="ThrowingPddlManager" name="ThrowingPddlManager">
+<area shape="rect" id="Node000001" title="PddlManager whose apply_effect always throws, used to exercise the dispatcher&#39;s exception handling in..." alt="" coords="18,241,169,267"/>
+<area shape="rect" id="Node000002" href="$classMockPddlManager.html" title="Minimal PddlManager implementation for testing. Records how many times effects are applied for assert..." alt="" coords="29,168,158,193"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="96,209,96,241,91,241,91,209"/>
+<area shape="rect" id="Node000003" href="$classomni__plan_1_1PddlManager.html" title="Base class for managing PDDL domain and problem generation." alt="" coords="12,94,175,120"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="87,135,89,167,84,167,82,135"/>
+<area shape="poly" id="edge4_Node000002_Node000003" title=" " alt="" coords="105,135,103,167,98,167,100,135"/>
+<area shape="rect" id="Node000004" href="$classomni__plan_1_1utils_1_1ParameterLoader.html" title="Base class for loading parameters." alt="" coords="5,5,182,46"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="96,62,96,93,91,93,91,62"/>
+</map>

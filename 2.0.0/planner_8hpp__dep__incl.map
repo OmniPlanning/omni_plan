@@ -1,0 +1,80 @@
+<map id="omni_plan/include/omni_plan/planner.hpp" name="omni_plan/include/omni_plan/planner.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="1468,5,1625,46"/>
+<area shape="rect" id="Node000002" href="$planner_8cpp.html" title=" " alt="" coords="295,109,430,150"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1452,31,1224,37,932,49,648,68,532,81,443,97,402,111,400,106,442,91,531,76,648,63,932,44,1224,32,1452,26"/>
+<area shape="rect" id="Node000003" href="$load__plugins__state_8cpp.html" title=" " alt="" coords="454,102,623,157"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="1452,28,1296,30,1091,39,863,60,748,76,635,97,609,103,607,98,634,91,747,71,862,55,1091,34,1296,25,1452,23"/>
+<area shape="rect" id="Node000004" href="$plan__state_8cpp.html" title=" " alt="" coords="647,109,827,150"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="1452,32,1329,37,1176,49,1007,68,839,97,789,111,787,106,838,91,1006,62,1175,43,1329,32,1452,26"/>
+<area shape="rect" id="Node000005" href="$test__planner_8cpp.html" title=" " alt="" coords="851,109,983,150"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="1452,34,1245,53,1123,71,1003,97,961,111,959,106,1002,91,1122,66,1244,48,1452,29"/>
+<area shape="rect" id="Node000006" href="$benchmark_8cpp.html" title=" " alt="" coords="5,220,200,276"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="1452,33,1346,40,1228,53,1121,71,1079,83,1048,96,1032,112,1024,131,1016,150,997,167,965,181,926,192,833,206,726,211,611,211,385,206,289,208,212,215,183,222,181,217,211,210,288,202,385,201,611,206,726,206,833,201,925,187,963,176,994,162,1011,147,1019,129,1027,109,1045,92,1077,78,1120,66,1227,47,1345,35,1452,28"/>
+<area shape="rect" id="Node000007" href="$cache__planner_8hpp.html" title="Public CachePlanner plugin: a two&#45;level plan cache wrapping another planner plugin." alt="" coords="1058,94,1230,165"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="1453,47,1351,69,1242,97,1231,100,1229,95,1240,91,1350,64,1452,42"/>
+<area shape="rect" id="Node000014" href="$test__portfolio__planner_8cpp.html" title=" " alt="" coords="1227,331,1364,402"/>
+<area shape="poly" id="edge35_Node000001_Node000014" title=" " alt="" coords="1531,61,1516,95,1507,123,1503,149,1500,194,1492,238,1482,261,1465,285,1443,306,1418,324,1366,349,1364,344,1416,319,1440,302,1460,282,1477,258,1487,236,1494,194,1497,148,1502,122,1511,93,1526,59"/>
+<area shape="rect" id="Node000015" href="$colin__planner_8hpp.html" title=" " alt="" coords="1525,94,1688,165"/>
+<area shape="poly" id="edge15_Node000001_Node000015" title=" " alt="" coords="1568,58,1588,92,1584,95,1563,61"/>
+<area shape="rect" id="Node000018" href="$lpg__planner_8hpp.html" title=" " alt="" coords="1848,102,2050,157"/>
+<area shape="poly" id="edge18_Node000001_Node000018" title=" " alt="" coords="1640,48,1848,100,1847,105,1639,53"/>
+<area shape="rect" id="Node000021" href="$mrta__planner_8hpp.html" title=" " alt="" coords="2203,102,2423,157"/>
+<area shape="poly" id="edge21_Node000001_Node000021" title=" " alt="" coords="1641,36,2063,91,2203,110,2202,116,2062,97,1640,42"/>
+<area shape="rect" id="Node000023" href="$test__mrta_8cpp.html" title=" " alt="" coords="2411,220,2554,276"/>
+<area shape="poly" id="edge24_Node000001_Node000023" title=" " alt="" coords="1641,26,1848,30,2097,41,2215,50,2317,61,2394,75,2420,83,2438,92,2461,120,2476,154,2483,189,2485,219,2480,220,2478,190,2471,156,2457,123,2434,96,2418,88,2392,80,2316,66,2214,55,2096,47,1847,36,1641,31"/>
+<area shape="rect" id="Node000024" href="$optic__planner_8hpp.html" title=" " alt="" coords="2574,94,2738,165"/>
+<area shape="poly" id="edge25_Node000001_Node000024" title=" " alt="" coords="1641,27,2014,45,2251,64,2491,91,2574,106,2573,111,2490,97,2251,69,2013,51,1641,32"/>
+<area shape="rect" id="Node000027" href="$popf__planner_8hpp.html" title=" " alt="" coords="2900,102,3118,157"/>
+<area shape="poly" id="edge28_Node000001_Node000027" title=" " alt="" coords="1641,27,2117,47,2432,66,2751,91,2900,109,2900,114,2750,97,2432,71,2117,53,1641,33"/>
+<area shape="rect" id="Node000030" href="$portfolio__planner__selector_8hpp.html" title="UCB1 bandit for cost&#45;aware planner selection." alt="" coords="1253,94,1450,165"/>
+<area shape="poly" id="edge31_Node000001_Node000030" title=" " alt="" coords="1497,56,1420,96,1417,91,1494,51"/>
+<area shape="rect" id="Node000032" href="$smtp__planner_8hpp.html" title=" " alt="" coords="3244,102,3470,157"/>
+<area shape="poly" id="edge36_Node000001_Node000032" title=" " alt="" coords="1641,25,1898,28,2267,39,2695,58,2915,73,3131,91,3244,106,3244,111,3130,97,2915,78,2695,64,2267,44,1898,34,1641,30"/>
+<area shape="rect" id="Node000035" href="$vhpop__planner_8hpp.html" title=" " alt="" coords="3632,94,3803,165"/>
+<area shape="poly" id="edge39_Node000001_Node000035" title=" " alt="" coords="1641,24,1948,25,2402,34,2937,54,3212,70,3483,91,3631,111,3631,116,3482,97,3212,76,2936,59,2402,39,1948,31,1641,29"/>
+<area shape="poly" id="edge7_Node000007_Node000006" title=" " alt="" coords="1044,167,1040,167,915,186,809,194,714,195,626,192,538,189,443,190,337,197,212,215,183,222,181,217,211,210,336,192,443,184,538,184,626,187,714,190,809,189,915,181,1039,162,1043,161"/>
+<area shape="rect" id="Node000008" href="$cache__planner_8cpp.html" title=" " alt="" coords="453,213,618,283"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="1044,167,1040,167,979,179,926,186,835,190,745,196,692,203,631,215,620,218,618,213,630,210,692,198,744,190,835,185,925,180,978,174,1039,162,1043,161"/>
+<area shape="rect" id="Node000009" href="$test__cache__detail__sha256_8cpp.html" title=" " alt="" coords="642,220,843,276"/>
+<area shape="poly" id="edge9_Node000007_Node000009" title=" " alt="" coords="1044,166,1041,167,855,215,831,222,830,217,854,210,1039,162,1042,161"/>
+<area shape="rect" id="Node000010" href="$test__cache__planner_8cpp.html" title=" " alt="" coords="867,220,1029,276"/>
+<area shape="poly" id="edge10_Node000007_Node000010" title=" " alt="" coords="1074,175,994,222,992,218,1071,171"/>
+<area shape="rect" id="Node000011" href="$test__cache__planner__extras_8cpp.html" title=" " alt="" coords="224,220,429,276"/>
+<area shape="poly" id="edge11_Node000007_Node000011" title=" " alt="" coords="1044,167,1040,167,950,182,873,190,741,193,609,195,532,201,442,215,411,222,410,217,441,210,531,196,608,189,741,187,873,185,949,177,1039,162,1043,161"/>
+<area shape="rect" id="Node000012" href="$portfolio__planner_8hpp.html" title="Portfolio planner with POIROT&#45;based cost&#45;aware planner selection." alt="" coords="1053,213,1235,283"/>
+<area shape="poly" id="edge12_Node000007_Node000012" title=" " alt="" coords="1146,180,1146,212,1141,212,1141,180"/>
+<area shape="rect" id="Node000013" href="$portfolio__planner_8cpp.html" title=" " alt="" coords="1037,339,1203,394"/>
+<area shape="poly" id="edge13_Node000012_Node000013" title=" " alt="" coords="1136,299,1128,339,1123,338,1131,298"/>
+<area shape="poly" id="edge14_Node000012_Node000014" title=" " alt="" coords="1203,291,1252,329,1249,333,1200,295"/>
+<area shape="rect" id="Node000016" href="$colin__planner_8cpp.html" title=" " alt="" coords="1704,213,1853,283"/>
+<area shape="poly" id="edge16_Node000015_Node000016" title=" " alt="" coords="1672,172,1729,210,1726,214,1669,176"/>
+<area shape="rect" id="Node000017" href="$test__colin__planner_8cpp.html" title=" " alt="" coords="1525,220,1680,276"/>
+<area shape="poly" id="edge17_Node000015_Node000017" title=" " alt="" coords="1607,180,1606,220,1601,220,1602,180"/>
+<area shape="rect" id="Node000019" href="$lpg__planner_8cpp.html" title=" " alt="" coords="2045,220,2216,276"/>
+<area shape="poly" id="edge19_Node000018_Node000019" title=" " alt="" coords="2005,164,2089,217,2087,222,2003,168"/>
+<area shape="rect" id="Node000020" href="$test__lpg__planner_8cpp.html" title=" " alt="" coords="1877,220,2021,276"/>
+<area shape="poly" id="edge20_Node000018_Node000020" title=" " alt="" coords="1952,172,1952,220,1946,220,1946,172"/>
+<area shape="rect" id="Node000022" href="$mrta__planner_8cpp.html" title=" " alt="" coords="2240,213,2387,283"/>
+<area shape="poly" id="edge22_Node000021_Node000022" title=" " alt="" coords="2316,173,2316,212,2310,212,2310,173"/>
+<area shape="poly" id="edge23_Node000021_Node000023" title=" " alt="" coords="2367,164,2444,217,2441,222,2364,168"/>
+<area shape="rect" id="Node000025" href="$optic__planner_8cpp.html" title=" " alt="" coords="2758,213,2909,283"/>
+<area shape="poly" id="edge26_Node000024_Node000025" title=" " alt="" coords="2723,171,2782,210,2779,214,2720,176"/>
+<area shape="rect" id="Node000026" href="$test__optic__planner_8cpp.html" title=" " alt="" coords="2578,220,2734,276"/>
+<area shape="poly" id="edge27_Node000024_Node000026" title=" " alt="" coords="2658,180,2658,220,2653,220,2653,180"/>
+<area shape="rect" id="Node000028" href="$popf__planner_8cpp.html" title=" " alt="" coords="3110,213,3255,283"/>
+<area shape="poly" id="edge29_Node000027_Node000028" title=" " alt="" coords="3063,164,3133,210,3130,215,3060,168"/>
+<area shape="rect" id="Node000029" href="$test__popf__planner_8cpp.html" title=" " alt="" coords="2933,220,3085,276"/>
+<area shape="poly" id="edge30_Node000027_Node000029" title=" " alt="" coords="3012,172,3012,220,3006,220,3006,172"/>
+<area shape="poly" id="edge32_Node000030_Node000012" title=" " alt="" coords="1278,175,1207,214,1204,210,1275,170"/>
+<area shape="poly" id="edge34_Node000030_Node000014" title=" " alt="" coords="1316,179,1300,214,1293,244,1291,275,1293,331,1288,331,1285,275,1288,243,1295,212,1311,177"/>
+<area shape="rect" id="Node000031" href="$portfolio__planner__selector_8cpp.html" title=" " alt="" coords="1309,213,1451,283"/>
+<area shape="poly" id="edge33_Node000030_Node000031" title=" " alt="" coords="1366,179,1374,212,1369,213,1361,180"/>
+<area shape="rect" id="Node000033" href="$smtp__planner_8cpp.html" title=" " alt="" coords="3459,213,3612,283"/>
+<area shape="poly" id="edge37_Node000032_Node000033" title=" " alt="" coords="3412,163,3485,210,3482,215,3409,168"/>
+<area shape="rect" id="Node000034" href="$test__smtp__planner_8cpp.html" title=" " alt="" coords="3279,220,3435,276"/>
+<area shape="poly" id="edge38_Node000032_Node000034" title=" " alt="" coords="3360,172,3360,220,3354,220,3354,172"/>
+<area shape="rect" id="Node000036" href="$vhpop__planner_8cpp.html" title=" " alt="" coords="3822,213,3988,283"/>
+<area shape="poly" id="edge40_Node000035_Node000036" title=" " alt="" coords="3787,171,3851,210,3848,214,3784,175"/>
+<area shape="rect" id="Node000037" href="$test__vhpop__planner_8cpp.html" title=" " alt="" coords="3636,220,3798,276"/>
+<area shape="poly" id="edge41_Node000035_Node000037" title=" " alt="" coords="3720,180,3720,220,3714,220,3714,180"/>
+</map>

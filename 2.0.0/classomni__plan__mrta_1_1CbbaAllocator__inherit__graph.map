@@ -1,0 +1,7 @@
+<map id="omni_plan_mrta::CbbaAllocator" name="omni_plan_mrta::CbbaAllocator">
+<area shape="rect" id="Node000001" title="Consensus&#45;Based Bundle Algorithm (CBBA) with h_add / h_max bidding." alt="" coords="5,168,206,193"/>
+<area shape="rect" id="Node000002" href="$classomni__plan__mrta_1_1TaskAllocator.html" title="Abstract base class for multi&#45;robot task allocation strategies." alt="" coords="6,94,205,120"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="108,135,108,167,103,167,103,135"/>
+<area shape="rect" id="Node000003" href="$classomni__plan_1_1utils_1_1ParameterLoader.html" title="Base class for loading parameters." alt="" coords="17,5,194,46"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="108,62,108,93,103,93,103,62"/>
+</map>

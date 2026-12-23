@@ -1,0 +1,9 @@
+<map id="omni_plan_knowledge_base::KnowledgeBaseClient" name="omni_plan_knowledge_base::KnowledgeBaseClient">
+<area shape="rect" id="Node000001" title="Client interface for interacting with the knowledge base." alt="" coords="119,117,309,158"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,13,87,38"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="64,50,82,71,103,91,148,114,145,119,100,95,78,75,60,53"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="111,5,317,46"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="217,61,217,117,211,117,211,61"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="342,13,422,38"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="356,50,291,95,252,119,249,114,289,91,353,45"/>
+</map>

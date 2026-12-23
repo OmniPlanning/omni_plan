@@ -1,0 +1,10 @@
+<map id="omni_plan::pddl::PlanningGraph" name="omni_plan::pddl::PlanningGraph">
+<area shape="rect" id="Node000001" title="A directed acyclic graph of plan actions for parallel execution." alt="" coords="19,325,186,366"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="33,102,172,143"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="101,158,96,214,97,274,102,325,97,325,92,275,91,214,96,158"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="142,214,308,254"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="137,151,205,211,202,215,134,155"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,5,200,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="105,46,105,102,100,102,100,46"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="194,267,126,327,122,323,190,263"/>
+</map>

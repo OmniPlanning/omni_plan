@@ -1,0 +1,141 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" title=" " alt="" coords="285,961,374,986"/>
+<area shape="rect" id="Node000001" href="$classMockAction.html" title=" " alt="" coords="536,837,627,862"/>
+<area shape="poly" id="edge3_Node000000_Node000001" title=" " alt="" coords="356,949,409,909,476,871,535,854,537,859,478,876,412,913,359,953"/>
+<area shape="rect" id="Node000065" href="$classAskChargeAction.html" title=" " alt="" coords="520,886,643,912"/>
+<area shape="poly" id="edge4_Node000000_Node000065" title=" " alt="" coords="379,953,476,920,519,909,521,914,478,926,381,958"/>
+<area shape="rect" id="Node000066" href="$classAssembleAction.html" title="Action that assembles two components brought by two robots." alt="" coords="524,936,640,961"/>
+<area shape="poly" id="edge5_Node000000_Node000066" title=" " alt="" coords="389,965,523,951,524,957,389,970"/>
+<area shape="rect" id="Node000067" href="$classChargeAction.html" title=" " alt="" coords="532,985,631,1010"/>
+<area shape="poly" id="edge6_Node000000_Node000067" title=" " alt="" coords="390,977,532,990,531,996,389,982"/>
+<area shape="rect" id="Node000068" href="$classMoveAction.html" title=" " alt="" coords="536,1034,627,1060"/>
+<area shape="poly" id="edge7_Node000000_Node000068" title=" " alt="" coords="382,990,478,1020,536,1035,535,1040,476,1026,381,995"/>
+<area shape="rect" id="Node000069" href="$classPickUpAction.html" title="Action that picks up a component from a room." alt="" coords="531,1084,632,1109"/>
+<area shape="poly" id="edge8_Node000000_Node000069" title=" " alt="" coords="359,994,412,1033,478,1070,532,1086,530,1091,476,1075,410,1038,356,999"/>
+<area shape="rect" id="Node000020" title=" " alt="" coords="265,5,394,46"/>
+<area shape="rect" id="Node000017" href="$classomni__plan__yasmin_1_1YasminAction.html" title="YasminAction class that integrates Yasmin state machines with OmniPlan actions. Inherits from both om..." alt="" coords="492,33,671,74"/>
+<area shape="poly" id="edge9_Node000020_Node000017" title=" " alt="" coords="410,32,492,41,492,46,409,37"/>
+<area shape="rect" id="Node000018" href="$classMoveYasminAction.html" title=" " alt="" coords="756,17,890,42"/>
+<area shape="poly" id="edge10_Node000017_Node000018" title=" " alt="" coords="686,41,755,34,756,39,687,46"/>
+<area shape="rect" id="Node000019" href="$classTestYasminAction.html" title="Concrete implementation of YasminAction for testing." alt="" coords="759,66,887,92"/>
+<area shape="poly" id="edge11_Node000017_Node000019" title=" " alt="" coords="687,62,759,70,758,75,686,67"/>
+<area shape="rect" id="Node000024" href="$classomni__plan_1_1utils_1_1ParameterLoader.html" title="Base class for loading parameters." alt="" coords="5,1432,182,1473"/>
+<area shape="rect" id="Node000025" href="$classomni__plan_1_1PddlManager.html" title="Base class for managing PDDL domain and problem generation." alt="" coords="248,1224,410,1249"/>
+<area shape="poly" id="edge12_Node000024_Node000025" title=" " alt="" coords="126,1420,312,1248,315,1252,130,1424"/>
+<area shape="rect" id="Node000031" href="$classomni__plan_1_1PlanDispatcher.html" title="Abstract base class for PDDL plan dispatchers." alt="" coords="242,1386,416,1412"/>
+<area shape="poly" id="edge18_Node000024_Node000031" title=" " alt="" coords="196,1426,268,1410,270,1415,198,1432"/>
+<area shape="rect" id="Node000034" href="$classomni__plan_1_1PlanValidator.html" title="Base class for validating planning solutions." alt="" coords="248,1493,411,1518"/>
+<area shape="poly" id="edge21_Node000024_Node000034" title=" " alt="" coords="198,1473,270,1490,268,1495,196,1478"/>
+<area shape="rect" id="Node000039" href="$classomni__plan_1_1Planner.html" title="Base class for automated planning algorithms." alt="" coords="264,1888,394,1913"/>
+<area shape="poly" id="edge25_Node000024_Node000039" title=" " alt="" coords="115,1485,323,1886,319,1888,110,1487"/>
+<area shape="rect" id="Node000002" href="$classomni__plan_1_1pddl_1_1Action.html" title="Represents an action in a PDDL domain." alt="" coords="253,444,406,469"/>
+<area shape="poly" id="edge44_Node000024_Node000002" title=" " alt="" coords="101,1416,322,469,327,470,106,1418"/>
+<area shape="rect" id="Node000059" href="$classomni__plan__mrta_1_1TaskAllocator.html" title="Abstract base class for multi&#45;robot task allocation strategies." alt="" coords="230,2372,429,2397"/>
+<area shape="poly" id="edge63_Node000024_Node000059" title=" " alt="" coords="106,1487,327,2370,322,2371,101,1489"/>
+<area shape="rect" id="Node000026" href="$classMockPddlManager.html" title="Minimal PddlManager implementation for testing. Records how many times effects are applied for assert..." alt="" coords="517,1133,646,1158"/>
+<area shape="poly" id="edge13_Node000025_Node000026" title=" " alt="" coords="369,1214,419,1191,476,1168,517,1157,518,1162,478,1174,422,1196,371,1219"/>
+<area shape="rect" id="Node000028" href="$classomni__plan__knowledge__base_1_1KbPddlManager.html" title="PDDL manager that uses ROS 2 services to communicate with the knowledge base." alt="" coords="504,1183,659,1223"/>
+<area shape="poly" id="edge15_Node000025_Node000028" title=" " alt="" coords="426,1221,504,1211,504,1216,426,1226"/>
+<area shape="rect" id="Node000030" href="$classomni__plan__knowledge__graph_1_1KgPddlManager.html" title="PDDL manager implementation using a knowledge graph for state representation." alt="" coords="502,1248,661,1289"/>
+<area shape="poly" id="edge17_Node000025_Node000030" title=" " alt="" coords="426,1246,503,1256,502,1261,426,1251"/>
+<area shape="rect" id="Node000027" href="$classThrowingPddlManager.html" title="PddlManager whose apply_effect always throws, used to exercise the dispatcher&#39;s exception handling in..." alt="" coords="748,1133,898,1158"/>
+<area shape="poly" id="edge14_Node000026_Node000027" title=" " alt="" coords="662,1143,747,1143,747,1148,662,1148"/>
+<area shape="rect" id="Node000029" href="$classTestableKbPddlManager.html" title="KbPddlManager exposing the cached goal flag so a test can simulate a missed goal&#45;removal update notif..." alt="" coords="741,1190,905,1216"/>
+<area shape="poly" id="edge16_Node000028_Node000029" title=" " alt="" coords="674,1200,741,1200,741,1206,674,1206"/>
+<area shape="rect" id="Node000032" href="$classomni__plan__dispatcher_1_1ParallelPlanDispatcher.html" title="Executes plan actions in parallel using a bounded thread pool." alt="" coords="502,1313,661,1354"/>
+<area shape="poly" id="edge19_Node000031_Node000032" title=" " alt="" coords="396,1379,502,1352,503,1357,397,1384"/>
+<area shape="rect" id="Node000033" href="$classomni__plan__dispatcher_1_1SequentialPlanDispatcher.html" title="Executes plan actions one at a time in topological order." alt="" coords="494,1379,670,1419"/>
+<area shape="poly" id="edge20_Node000031_Node000033" title=" " alt="" coords="432,1396,493,1396,493,1402,432,1402"/>
+<area shape="rect" id="Node000035" href="$classMockValidator.html" title=" " alt="" coords="530,1444,634,1469"/>
+<area shape="poly" id="edge22_Node000034_Node000035" title=" " alt="" coords="413,1487,529,1464,530,1469,414,1492"/>
+<area shape="rect" id="Node000037" href="$classTempFileValidator.html" title=" " alt="" coords="518,1493,645,1518"/>
+<area shape="poly" id="edge23_Node000034_Node000037" title=" " alt="" coords="427,1503,518,1503,518,1508,427,1508"/>
+<area shape="rect" id="Node000038" href="$classomni__plan__val_1_1ValValidator.html" title="Plan validator implementation for VAL&#45;generated plans." alt="" coords="492,1542,672,1568"/>
+<area shape="poly" id="edge24_Node000034_Node000038" title=" " alt="" coords="414,1519,513,1539,512,1544,413,1525"/>
+<area shape="rect" id="Node000040" href="$classMockPlanner.html" title=" " alt="" coords="533,1641,630,1666"/>
+<area shape="poly" id="edge26_Node000039_Node000040" title=" " alt="" coords="338,1872,357,1829,387,1775,426,1721,449,1697,476,1675,503,1662,532,1655,533,1660,505,1667,478,1680,453,1700,430,1724,391,1778,362,1831,343,1874"/>
+<area shape="rect" id="Node000041" href="$classParsePlanPlanner.html" title=" " alt="" coords="519,1690,644,1716"/>
+<area shape="poly" id="edge27_Node000039_Node000041" title=" " alt="" coords="343,1872,365,1838,395,1798,432,1758,476,1725,518,1708,520,1713,478,1729,436,1762,399,1802,369,1841,348,1875"/>
+<area shape="rect" id="Node000042" href="$classSolutionPlanner.html" title=" " alt="" coords="526,1740,638,1765"/>
+<area shape="poly" id="edge28_Node000039_Node000042" title=" " alt="" coords="351,1874,404,1823,439,1796,476,1774,524,1758,526,1763,478,1779,442,1801,408,1827,354,1878"/>
+<area shape="rect" id="Node000043" href="$classTempFilePlanner.html" title=" " alt="" coords="522,1789,641,1814"/>
+<area shape="poly" id="edge29_Node000039_Node000043" title=" " alt="" coords="365,1877,416,1849,476,1823,521,1810,522,1815,478,1828,419,1854,367,1882"/>
+<area shape="rect" id="Node000044" href="$classTestPlanner.html" title="Concrete planner for testing time parsing methods." alt="" coords="536,1592,627,1617"/>
+<area shape="poly" id="edge30_Node000039_Node000044" title=" " alt="" coords="335,1872,351,1819,379,1752,420,1684,446,1653,475,1626,504,1611,535,1604,536,1609,506,1616,479,1631,450,1657,424,1687,384,1755,356,1821,340,1873"/>
+<area shape="rect" id="Node000046" href="$classThrowingPlanner.html" title=" " alt="" coords="522,1838,641,1864"/>
+<area shape="poly" id="edge31_Node000039_Node000046" title=" " alt="" coords="409,1882,522,1860,523,1865,410,1887"/>
+<area shape="rect" id="Node000047" href="$classomni__plan__cache_1_1CachePlanner.html" title="Planner implementation that caches plans using exact and structural hashing to avoid redundant planne..." alt="" coords="477,1888,686,1913"/>
+<area shape="poly" id="edge32_Node000039_Node000047" title=" " alt="" coords="410,1898,477,1898,477,1903,410,1903"/>
+<area shape="rect" id="Node000051" href="$classomni__plan__colin_1_1ColinPlanner.html" title="Planner implementation using the COLIN algorithm." alt="" coords="485,1937,678,1962"/>
+<area shape="poly" id="edge36_Node000039_Node000051" title=" " alt="" coords="410,1913,513,1934,512,1939,409,1919"/>
+<area shape="rect" id="Node000052" href="$classomni__plan__lpg_1_1LpgPlanner.html" title="Planner implementation using the LPG (Local search for Planning Graphs) algorithm." alt="" coords="494,1986,670,2012"/>
+<area shape="poly" id="edge37_Node000039_Node000052" title=" " alt="" coords="367,1919,419,1947,478,1972,513,1983,511,1988,476,1978,416,1951,365,1924"/>
+<area shape="rect" id="Node000053" href="$classomni__plan__mrta_1_1MrtaPlanner.html" title="Multi&#45;Robot Task Allocation planner that decomposes PDDL problems across robots using a pluggable tas..." alt="" coords="487,2036,676,2061"/>
+<area shape="poly" id="edge38_Node000039_Node000053" title=" " alt="" coords="354,1923,408,1974,442,2000,478,2022,505,2032,503,2037,476,2027,439,2004,404,1978,351,1927"/>
+<area shape="rect" id="Node000055" href="$classomni__plan__optic_1_1OpticPlanner.html" title="Planner implementation using the OPTIC (Optimising Preferences and Time&#45;dependent Costs) algorithm." alt="" coords="484,2085,680,2110"/>
+<area shape="poly" id="edge40_Node000039_Node000055" title=" " alt="" coords="348,1925,369,1959,399,1999,436,2038,478,2071,500,2082,498,2087,476,2076,432,2042,395,2002,365,1962,343,1928"/>
+<area shape="rect" id="Node000056" href="$classomni__plan__popf_1_1PopfPlanner.html" title="Planner implementation using the POPF (Partial Order Planning with First&#45;Order logic) algorithm." alt="" coords="487,2134,676,2160"/>
+<area shape="poly" id="edge41_Node000039_Node000056" title=" " alt="" coords="343,1926,362,1970,391,2023,430,2076,453,2100,478,2121,498,2131,495,2136,476,2125,449,2104,426,2080,387,2026,357,1972,338,1928"/>
+<area shape="rect" id="Node000057" href="$classomni__plan__smtp_1_1SmtpPlanner.html" title="Planner implementation using the SMTP (Simple Temporal Problem) algorithm." alt="" coords="483,2184,680,2209"/>
+<area shape="poly" id="edge42_Node000039_Node000057" title=" " alt="" coords="340,1927,356,1980,384,2046,424,2114,450,2144,479,2170,497,2181,494,2185,475,2174,446,2148,420,2117,379,2049,351,1982,335,1929"/>
+<area shape="rect" id="Node000058" href="$classomni__plan__vhpop_1_1VhpopPlanner.html" title="Planner implementation using the VHPOP (Versatile Heuristic Partial Order Planner) algorithm." alt="" coords="477,2233,686,2258"/>
+<area shape="poly" id="edge43_Node000039_Node000058" title=" " alt="" coords="338,1928,351,1989,377,2069,396,2110,419,2150,446,2188,479,2220,495,2230,493,2235,475,2224,442,2191,414,2153,391,2113,372,2070,346,1991,332,1929"/>
+<area shape="rect" id="Node000048" href="$classTestableCachePlanner.html" title=" " alt="" coords="747,1860,899,1885"/>
+<area shape="poly" id="edge33_Node000047_Node000048" title=" " alt="" coords="702,1884,746,1879,747,1884,702,1889"/>
+<area shape="rect" id="Node000049" href="$classomni__plan__portfolio_1_1PortfolioPlanner.html" title="Portfolio planner that adds UCB1 planner selection and POIROT profiling on top of CachePlanner&#39;s two&#45;..." alt="" coords="756,1909,890,1950"/>
+<area shape="poly" id="edge34_Node000047_Node000049" title=" " alt="" coords="702,1912,756,1919,755,1924,702,1918"/>
+<area shape="rect" id="Node000050" href="$classTestablePortfolioPlanner.html" title=" " alt="" coords="960,1917,1123,1942"/>
+<area shape="poly" id="edge35_Node000049_Node000050" title=" " alt="" coords="905,1927,959,1927,959,1932,905,1932"/>
+<area shape="rect" id="Node000054" href="$classTestMrtaPlanner.html" title=" " alt="" coords="764,2036,882,2061"/>
+<area shape="poly" id="edge39_Node000053_Node000054" title=" " alt="" coords="692,2046,764,2046,764,2051,692,2051"/>
+<area shape="poly" id="edge48_Node000002_Node000001" title=" " alt="" coords="336,484,347,553,371,645,390,694,413,741,443,784,479,822,506,838,537,845,535,850,504,843,475,826,439,788,409,744,385,696,366,647,342,554,331,485"/>
+<area shape="poly" id="edge60_Node000002_Node000017" title=" " alt="" coords="331,427,343,358,367,266,386,217,410,168,439,123,475,84,490,72,494,77,479,88,444,127,415,171,391,219,372,268,348,359,336,428"/>
+<area shape="rect" id="Node000003" href="$classBlockingCancelAction.html" title="Action that blocks in run() until cancel() is invoked (or a timeout elapses). Used to exercise cancel..." alt="" coords="508,98,656,124"/>
+<area shape="poly" id="edge45_Node000002_Node000003" title=" " alt="" coords="332,428,346,366,372,286,391,244,414,203,442,166,475,133,506,117,508,122,479,137,446,169,419,206,396,247,377,288,351,367,338,429"/>
+<area shape="rect" id="Node000004" href="$classCallbackAction.html" title="Action that invokes a user&#45;supplied callback before returning. Returns CANCELED if cancel() was calle..." alt="" coords="528,148,636,173"/>
+<area shape="poly" id="edge46_Node000002_Node000004" title=" " alt="" coords="335,428,351,375,379,308,420,240,446,209,475,182,500,169,527,161,528,167,502,174,479,187,450,213,424,243,384,311,356,377,340,429"/>
+<area shape="rect" id="Node000005" href="$classCancelTriggerAction.html" title="Action that always succeeds but triggers a user callback on run(). cancel() is intentionally a no&#45;op ..." alt="" coords="512,197,651,222"/>
+<area shape="poly" id="edge47_Node000002_Node000005" title=" " alt="" coords="338,428,357,385,387,331,426,277,449,253,476,231,511,215,513,220,478,236,453,256,430,280,391,334,362,387,343,430"/>
+<area shape="rect" id="Node000006" href="$classMockDispatcherAction.html" title="Controllable mock action for dispatcher tests." alt="" coords="506,246,658,272"/>
+<area shape="poly" id="edge49_Node000002_Node000006" title=" " alt="" coords="343,428,365,394,395,354,432,314,476,281,504,268,506,273,478,285,436,318,399,358,369,397,348,431"/>
+<area shape="rect" id="Node000007" href="$classMockGraphAction.html" title=" " alt="" coords="519,296,644,321"/>
+<area shape="poly" id="edge50_Node000002_Node000007" title=" " alt="" coords="351,430,404,379,439,352,476,330,518,315,519,320,478,335,442,357,408,383,354,434"/>
+<area shape="rect" id="Node000008" href="$classMockPddlAction.html" title="Mock action for PDDL generation tests." alt="" coords="524,345,640,370"/>
+<area shape="poly" id="edge51_Node000002_Node000008" title=" " alt="" coords="365,433,416,405,476,379,523,366,524,371,478,384,419,410,367,438"/>
+<area shape="rect" id="Node000009" href="$classMockPlanAction.html" title="Mock action for Plan tests." alt="" coords="524,394,640,420"/>
+<area shape="poly" id="edge52_Node000002_Node000009" title=" " alt="" coords="413,437,523,416,524,421,414,443"/>
+<area shape="rect" id="Node000010" href="$classTestAction.html" title="Concrete implementation of Action for testing." alt="" coords="540,444,624,469"/>
+<area shape="poly" id="edge53_Node000002_Node000010" title=" " alt="" coords="422,454,539,454,539,459,422,459"/>
+<area shape="rect" id="Node000011" href="$classTestChargeAction.html" title="Mock action for charging robot." alt="" coords="519,493,644,518"/>
+<area shape="poly" id="edge54_Node000002_Node000011" title=" " alt="" coords="414,470,519,491,518,496,413,475"/>
+<area shape="rect" id="Node000012" href="$classTestMoveAction.html" title="Mock action for integration testing." alt="" coords="524,542,640,568"/>
+<area shape="poly" id="edge55_Node000002_Node000012" title=" " alt="" coords="367,475,419,503,478,528,524,542,523,547,476,534,416,507,365,480"/>
+<area shape="rect" id="Node000013" href="$classomni__plan__bt_1_1BtAction.html" title="Represents a Behavior Tree action in the omni_plan framework." alt="" coords="504,592,659,617"/>
+<area shape="poly" id="edge56_Node000002_Node000013" title=" " alt="" coords="354,479,408,530,442,556,478,578,505,589,503,594,476,583,439,560,404,534,351,483"/>
+<area shape="rect" id="Node000015" href="$classomni__plan__tests_1_1MockChargeAction.html" title="MockChargeAction &#45; A test action plugin for robot charging." alt="" coords="484,641,679,682"/>
+<area shape="poly" id="edge58_Node000002_Node000015" title=" " alt="" coords="348,481,400,554,437,593,478,627,499,639,496,643,476,632,433,597,396,557,344,484"/>
+<area shape="rect" id="Node000016" href="$classomni__plan__tests_1_1MockMoveAction.html" title="MockMoveAction &#45; A test action plugin for robot movement." alt="" coords="488,707,675,747"/>
+<area shape="poly" id="edge59_Node000002_Node000016" title=" " alt="" coords="342,482,361,528,390,584,430,642,453,668,479,692,498,704,496,708,475,696,449,672,425,645,386,587,357,530,338,484"/>
+<area shape="rect" id="Node000022" href="$classomni__plan__yasmin_1_1YasminFactoryAction.html" title="YasminFactoryAction class that integrates a Yasmin state machine with OmniPlan&#39;s Action interface." alt="" coords="492,772,671,813"/>
+<area shape="poly" id="edge61_Node000002_Node000022" title=" " alt="" coords="339,484,354,541,382,614,400,653,422,691,449,726,479,757,497,769,494,774,475,761,444,730,418,694,395,656,377,617,349,542,334,485"/>
+<area shape="rect" id="Node000014" href="$classMoveBtAction.html" title="MoveBtAction class that uses BtAction to execute a move action using a behavior tree defined in XML." alt="" coords="771,592,875,617"/>
+<area shape="poly" id="edge57_Node000013_Node000014" title=" " alt="" coords="674,602,771,602,771,607,674,607"/>
+<area shape="rect" id="Node000023" href="$classMoveYasminFactoryAction.html" title="MoveFactoryAction class that uses YasminAction to execute a move action using a state machine defined..." alt="" coords="734,780,912,805"/>
+<area shape="poly" id="edge62_Node000022_Node000023" title=" " alt="" coords="686,790,734,790,734,795,686,795"/>
+<area shape="rect" id="Node000060" href="$classomni__plan__mrta_1_1CbbaAllocator.html" title="Consensus&#45;Based Bundle Algorithm (CBBA) with h_add / h_max bidding." alt="" coords="482,2282,682,2308"/>
+<area shape="poly" id="edge64_Node000059_Node000060" title=" " alt="" coords="370,2362,476,2318,517,2306,519,2311,478,2323,372,2367"/>
+<area shape="rect" id="Node000061" href="$classomni__plan__mrta_1_1CoalitionFormationAllocator.html" title="PDDL&#45;aware task allocator that forms robot teams for multi&#45;robot goals and assigns individual goals t..." alt="" coords="497,2332,666,2373"/>
+<area shape="poly" id="edge65_Node000059_Node000061" title=" " alt="" coords="444,2367,496,2360,497,2366,444,2372"/>
+<area shape="rect" id="Node000062" href="$classomni__plan__mrta_1_1GreedyAuctionAllocator.html" title="Sequential Single&#45;Item Auction (SSI) with BFS&#45;distance bidding." alt="" coords="480,2397,684,2438"/>
+<area shape="poly" id="edge66_Node000059_Node000062" title=" " alt="" coords="445,2397,479,2402,479,2407,444,2402"/>
+<area shape="rect" id="Node000063" href="$classomni__plan__mrta_1_1RoundRobinAllocator.html" title="Assigns goals to robots in a cyclic round&#45;robin order." alt="" coords="487,2463,676,2503"/>
+<area shape="poly" id="edge67_Node000059_Node000063" title=" " alt="" coords="373,2402,478,2447,513,2460,511,2465,476,2452,371,2407"/>
+<area shape="rect" id="Node000064" href="$classomni__plan__mrta_1_1SsiAffinityAllocator.html" title="Sequential Single&#45;Item Auction (SSI) with 1&#45;hop affinity bidding." alt="" coords="494,2528,670,2569"/>
+<area shape="poly" id="edge68_Node000059_Node000064" title=" " alt="" coords="354,2407,408,2460,442,2488,478,2513,504,2525,502,2530,476,2517,438,2493,404,2464,350,2411"/>
+<area shape="rect" id="Node000045" title=" " alt="" coords="297,1592,362,1617"/>
+<area shape="poly" id="edge69_Node000045_Node000044" title=" " alt="" coords="377,1602,535,1602,535,1607,377,1607"/>
+<area shape="rect" id="Node000036" title=" " alt="" coords="280,1444,378,1469"/>
+<area shape="poly" id="edge70_Node000036_Node000035" title=" " alt="" coords="394,1454,529,1454,529,1459,394,1459"/>
+<area shape="rect" id="Node000021" title=" " alt="" coords="255,70,404,96"/>
+<area shape="poly" id="edge71_Node000021_Node000017" title=" " alt="" coords="418,70,492,61,492,67,419,75"/>
+</map>

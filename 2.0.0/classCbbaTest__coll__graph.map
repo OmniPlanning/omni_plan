@@ -1,0 +1,7 @@
+<map id="CbbaTest" name="CbbaTest">
+<area shape="rect" id="Node000001" title=" " alt="" coords="85,132,162,158"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,20,98,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="70,58,118,130,113,133,66,61"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="121,5,270,61"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="171,76,134,133,129,130,167,73"/>
+</map>

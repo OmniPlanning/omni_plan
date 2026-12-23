@@ -67,9 +67,6 @@ private:
 class GeneratePddlStateTest : public ::testing::Test {
 protected:
   void SetUp() override {
-    if (!rclcpp::ok()) {
-      rclcpp::init(0, nullptr);
-    }
     // The state plugins are exported through the yasmin plugin index.
     this->loader_ = std::make_unique<pluginlib::ClassLoader<yasmin::State>>(
         "yasmin", "yasmin::State");
@@ -107,4 +104,12 @@ TEST_F(GeneratePddlStateTest, GoalLessProblemAborts) {
 
 TEST_F(GeneratePddlStateTest, ProblemWithGoalsSucceeds) {
   EXPECT_EQ(this->run_state(true), yasmin_ros::basic_outcomes::SUCCEED);
+}
+
+int main(int argc, char **argv) {
+  testing::InitGoogleTest(&argc, argv);
+  rclcpp::init(argc, argv);
+  auto result = RUN_ALL_TESTS();
+  rclcpp::shutdown();
+  return result;
 }
